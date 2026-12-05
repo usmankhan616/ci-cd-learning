@@ -10,6 +10,6 @@ This repository demonstrates an automatic GitHub Actions pipeline for a small st
 
 ## One-time setup
 
-In the repository's **Settings → Pages**, choose **GitHub Actions** as the build and deployment source if it is not already selected. The workflow deploys automatically after the next successful push to any branch.
+Before the first deployment, open the repository's **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. The workflow's `GITHUB_TOKEN` cannot create/enable the Pages site by itself. After this one-time setup, every successful push deploys automatically.
 
 The workflow is in `.github/workflows/ci-cd.yml`; the demo page is in `site/index.html`. No build tools or package installation are needed.
